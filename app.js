@@ -1,5 +1,5 @@
 import express from "express";
-import employees from "#db/employees";
+import employees from "./db/employees";
 
 const app = express();
 
